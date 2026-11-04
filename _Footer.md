@@ -1,4 +1,4 @@
-CONCEPT CODED AS MINI -PROJECT LEVEL ALONG WITH HANDWRITTEN CODE UNDER DAY 6 IN GIT-HUB REPOSITORY[https://github.com/yug-4444/DA____AI]
+CONCEPT CODED AS MINI -PROJECT LEVEL ALONG WITH HANDWRITTEN CODE UNDER DAY 6 IN GIT-HUB REPOSITORY[https://github.com/yug-4444/DA____AI___ML]
 
 # Linear Regression From Scratch
 # ----------------------------------------------------------------------------
