@@ -1,5 +1,8 @@
-CONCEPT CODED AS MINI -PROJECT LEVEL ALONG WITH HANDWRITTEN CODE UNDER DAY 6 IN GIT-HUB REPOSITORY[https://github.com/yug-4444/DA____AI___ML]
+CONCEPT CODED AS MINI -PROJECT LEVEL ALONG WITH HANDWRITTEN DERIVATION OF MATHS 
+CODE UNDER DAY 6 IN 
+GIT-HUB REPOSITORY ---> [https://github.com/yug-4444/DA____AI___ML]
 
+********1********
 # Linear Regression From Scratch
 # ----------------------------------------------------------------------------
 # Features Implemented:
@@ -45,6 +48,8 @@ CONCEPT CODED AS MINI -PROJECT LEVEL ALONG WITH HANDWRITTEN CODE UNDER DAY 6 IN 
 #    - Comparison Against sklearn Implementations
 #================================================================================================
 
+
+********2********
 #================================================================================================
 # Locally Weighted Linear Regression (LWLR)
 #------------------------------------------------------------------------------------------------
@@ -82,6 +87,8 @@ CONCEPT CODED AS MINI -PROJECT LEVEL ALONG WITH HANDWRITTEN CODE UNDER DAY 6 IN 
 # Prediction is expensive.
 #================================================================================================
 
+
+********3********
 #================================================================================================
 #Logistic Regression
 #
@@ -121,3 +128,37 @@ CONCEPT CODED AS MINI -PROJECT LEVEL ALONG WITH HANDWRITTEN CODE UNDER DAY 6 IN 
 # Implemented entirely using NumPy without machine learning libraries.
 # 
 #================================================================================================
+
+********4********
+#DISCRIMINATION ANALYSES
+#
+# Implemented Linear Discriminant Analysis (LDA) and
+# Quadratic Discriminant Analysis (QDA) from scratch using NumPy.
+#
+# Features:
+# - Multiclass classification support
+# - Class prior probability estimation
+# - Class mean (centroid) estimation
+# - Shared covariance matrix computation for LDA
+# - Class-specific covariance matrix computation for QDA
+# - Stable log-determinant computation using slogdet
+# - Pseudoinverse-based covariance handling for singular matrices
+# - Cached covariance inverses for faster prediction
+# - Vectorized prediction for multiple samples
+# - Unified fit(), predict(), and accuracy() API
+#
+# Mathematical Foundation:
+# Assumes class-conditional Gaussian distributions:
+#       P(X | Y = k) ~ N(mu_k, Sigma_k)
+#
+# LDA:
+#     Sigma_k = Sigma (shared covariance)
+#     Produces linear decision boundaries.
+#
+# QDA:
+#     Sigma_k differs across classes.
+#     Produces quadratic decision boundaries.
+#
+# Implemented entirely from mathematical formulations
+# without relying on external machine learning libraries.
+#=========================================================================
